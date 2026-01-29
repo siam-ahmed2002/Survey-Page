@@ -1,0 +1,27 @@
+body{
+
+background-image:url(practice2.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+
+}
+
+#pre1{
+text-align: center;
+color: white;
+}
+
+#pre2{
+    text-align: center;
+    
+    font-family: 'Courier New', Courier, monospace;
+
+
+}
+
+#h1{
+    text-align:center;
+    color:white;
+    font-size: 30px;
+}
